@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- TinyTerra: a slab with tree rings and a touch glow -->
+    <path android:strokeColor="#FF7A5A3C" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M54,54m-26,0a26,22 0,1 1,52 0a26,22 0,1 1,-52 0" />
+    <path android:strokeColor="#FF9C7651" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M54,54m-17,0a17,14 0,1 1,34 0a17,14 0,1 1,-34 0" />
+    <path android:strokeColor="#FFC49A6C" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M54,54m-9,0a9,7 0,1 1,18 0a9,7 0,1 1,-18 0" />
+    <path android:fillColor="#FFE8A24A" android:pathData="M62,47m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>
