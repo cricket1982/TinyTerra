@@ -132,7 +132,7 @@ class Patch(var name: String, val v: FloatArray, val slots: Array<Slot>) {
 class PlaySettings {
     var root = 0               // 0 = C
     var octave = 3             // bottom-left cell sits in this octave (C3 = MIDI 48)
-    var scale = 1              // index into Scales.all (custom Scala scale = -1)
+    var scale = 1              // index into Scale.all (custom Scala scale = -1)
     var custom: Scale? = null
     var cols = 6
     var rows = 4
@@ -143,7 +143,7 @@ class PlaySettings {
     var pressSens = 0.5f
     var quick = intArrayOf(P.a(P.TIMBRE), P.a(P.COLOUR), P.BL_AMT, P.F_CUT, P.F_RES, P.DL_MIX, P.RV_MIX)
 
-    val currentScale: Scale get() = if (scale < 0) (custom ?: Scales.all[0]) else Scales.all[scale.coerceIn(0, Scales.all.size - 1)]
+    val currentScale: Scale get() = if (scale < 0) (custom ?: Scale.all[0]) else Scale.all[scale.coerceIn(0, Scale.all.size - 1)]
 
     fun toJson() = JSONObject().apply {
         put("root", root); put("octave", octave); put("scale", scale); put("cols", cols); put("rows", rows)

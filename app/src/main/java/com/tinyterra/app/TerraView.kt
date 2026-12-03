@@ -282,11 +282,11 @@ class TerraView(private val app: MainActivity) : View(app) {
         val y = 60f
         val sc = play.currentScale
         button(rect(10f, y, 190f, 40f), "Scale: ${sc.name}", size = 14f) {
-            val items = Scales.all.map { it.name } + listOf("Load Scala file…") + (play.custom?.let { listOf("Custom: ${it.name}") } ?: emptyList())
+            val items = Scale.all.map { it.name } + listOf("Load Scala file…") + (play.custom?.let { listOf("Custom: ${it.name}") } ?: emptyList())
             app.pick("Scale", items) { i ->
                 when {
-                    i < Scales.all.size -> play.scale = i
-                    i == Scales.all.size -> app.openScala()
+                    i < Scale.all.size -> play.scale = i
+                    i == Scale.all.size -> app.openScala()
                     else -> play.scale = -1
                 }
             }
